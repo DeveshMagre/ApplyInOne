@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:4001/api/auth/login
+method: POST
+order: 3000
