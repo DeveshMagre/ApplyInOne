@@ -7,10 +7,21 @@ const {
   registerLimiter
 } = require("../middleware/rateLimit.middleware");
 
+const os = require("os");
+
+
 
 
 
 const router = express.Router();
+
+
+router.get("/health", (req, res) => {
+  res.json({
+    status: "healthy",
+    instance: os.hostname()
+  });
+});
 
 router.post("/register", registerLimiter, register);
 router.post("/login", loginLimiter, login);
