@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:4001/api/auth/refresh
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"refreshToken\": \"426ff59e99da5465ef1424b3bfaa452530278d25f1747fb3643477e87891856e\"\r
+
+    }"
+order: 4000
